@@ -31,4 +31,10 @@ test('关联样本保留来源范围和实际发生顺序', () => {
   assert.equal(row('dispatch_commitments','C3').journey,row('dispatch_commitments','C4').journey)
   assert.ok(row('field_notes','F2').received > row('field_notes','F3').received)
   assert.equal(row('field_bands','P1-S10').squareMetres,110)
+  for (const block of data.blocks) {
+    const area = data.field_bands.filter(band => band.block === block.id)
+      .reduce((sum, band) => sum + band.squareMetres, 0)
+    assert.equal(area, block.size, block.id)
+  }
+  assert.ok(row('field_notes','F2').received > row('settlement_lines','SL1').closedAt)
 })
