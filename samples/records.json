@@ -1,0 +1,212 @@
+{
+  "blocks": [
+    {
+      "id": "P1",
+      "farm": "户甲",
+      "district": "west",
+      "size": 1800,
+      "distanceMin": 8
+    },
+    {
+      "id": "P2",
+      "farm": "户乙",
+      "district": "west",
+      "size": 1350,
+      "distanceMin": 11
+    },
+    {
+      "id": "P3",
+      "farm": "户丙",
+      "district": "east",
+      "size": 2000,
+      "distanceMin": 37
+    }
+  ],
+  "resources": [
+    {
+      "id": "D1",
+      "machine": "M-1",
+      "driver": "师傅甲",
+      "qualified": "tillage",
+      "from": 410,
+      "to": 720
+    },
+    {
+      "id": "D2",
+      "machine": "M-1",
+      "driver": "师傅乙",
+      "qualified": "watering",
+      "from": 650,
+      "to": 970
+    },
+    {
+      "id": "D3",
+      "machine": "M-2",
+      "driver": "师傅甲",
+      "qualified": "tillage,watering",
+      "from": 660,
+      "to": 900
+    },
+    {
+      "id": "D4",
+      "machine": "M-2",
+      "driver": "师傅丙",
+      "qualified": "tillage",
+      "from": 690,
+      "to": 930
+    }
+  ],
+  "orders": [
+    {
+      "id": "A1",
+      "block": "P1",
+      "operation": "tillage",
+      "required": 1600,
+      "startFee": 8200,
+      "sharedFee": 6000,
+      "requested": 491
+    },
+    {
+      "id": "A2",
+      "block": "P2",
+      "operation": "tillage",
+      "required": 1200,
+      "startFee": 7600,
+      "sharedFee": 6000,
+      "requested": 510
+    },
+    {
+      "id": "A3",
+      "block": "P3",
+      "operation": "watering",
+      "required": 1300,
+      "startFee": 7800,
+      "sharedFee": 6500,
+      "requested": 725
+    }
+  ],
+  "weather_windows": [
+    {
+      "id": "W1",
+      "district": "west",
+      "operation": "tillage",
+      "at": 440,
+      "from": 480,
+      "to": 800,
+      "mode": "open"
+    },
+    {
+      "id": "W2",
+      "district": "west",
+      "operation": "tillage",
+      "at": 600,
+      "from": 610,
+      "to": 680,
+      "mode": "closed"
+    },
+    {
+      "id": "W3",
+      "district": "west",
+      "operation": "tillage",
+      "at": 661,
+      "from": 685,
+      "to": 855,
+      "mode": "open"
+    },
+    {
+      "id": "W4",
+      "district": "east",
+      "operation": "watering",
+      "at": 650,
+      "from": 690,
+      "to": 900,
+      "mode": "open"
+    }
+  ],
+  "field_notes": [
+    {
+      "id": "F1",
+      "order": "A1",
+      "resource": "D1",
+      "band": "S01-S06",
+      "area": 760,
+      "at": 590,
+      "received": 592,
+      "kind": "worked"
+    },
+    {
+      "id": "F2",
+      "order": "A1",
+      "resource": "D1",
+      "band": "S07-S10",
+      "area": 460,
+      "at": 606,
+      "received": 633,
+      "kind": "worked"
+    },
+    {
+      "id": "F3",
+      "order": "A1",
+      "resource": "D1",
+      "band": null,
+      "area": 0,
+      "at": 607,
+      "received": 610,
+      "kind": "broken"
+    },
+    {
+      "id": "F4",
+      "order": "A1",
+      "resource": "D4",
+      "band": "S10-S14",
+      "area": 530,
+      "at": 713,
+      "received": 716,
+      "kind": "worked"
+    },
+    {
+      "id": "F5",
+      "order": "A2",
+      "resource": "D4",
+      "band": "S01-S07",
+      "area": 1200,
+      "at": 752,
+      "received": 758,
+      "kind": "worked"
+    }
+  ],
+  "dispatch_commitments": [
+    {
+      "id": "C1",
+      "order": "A1",
+      "resource": "D1",
+      "from": 520,
+      "to": 665,
+      "stage": "confirmed"
+    },
+    {
+      "id": "C2",
+      "order": "A2",
+      "resource": "D1",
+      "from": 665,
+      "to": 750,
+      "stage": "offered"
+    },
+    {
+      "id": "C3",
+      "order": "A1",
+      "resource": "D4",
+      "from": 690,
+      "to": 731,
+      "stage": "acceptedHandover"
+    },
+    {
+      "id": "C4",
+      "order": "A2",
+      "resource": "D4",
+      "from": 742,
+      "to": 781,
+      "stage": "confirmed"
+    }
+  ]
+}

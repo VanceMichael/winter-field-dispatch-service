@@ -1,0 +1,53 @@
+{
+  "blocks": {
+    "id": "text",
+    "farm": "text",
+    "district": "text",
+    "size": "int",
+    "distanceMin": "int"
+  },
+  "resources": {
+    "id": "text",
+    "machine": "text",
+    "driver": "text",
+    "qualified": "text",
+    "from": "int",
+    "to": "int"
+  },
+  "orders": {
+    "id": "text",
+    "block": "@blocks",
+    "operation": "text",
+    "required": "int",
+    "startFee": "int",
+    "sharedFee": "int",
+    "requested": "int"
+  },
+  "weather_windows": {
+    "id": "text",
+    "district": "text",
+    "operation": "text",
+    "at": "int",
+    "from": "int",
+    "to": "int",
+    "mode": "text"
+  },
+  "field_notes": {
+    "id": "text",
+    "order": "@orders",
+    "resource": "@resources",
+    "band": "text",
+    "area": "int",
+    "at": "int",
+    "received": "int",
+    "kind": "text"
+  },
+  "dispatch_commitments": {
+    "id": "text",
+    "order": "@orders",
+    "resource": "@resources",
+    "from": "int",
+    "to": "int",
+    "stage": "text"
+  }
+}
