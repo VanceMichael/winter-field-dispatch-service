@@ -21,7 +21,8 @@
     "required": "int",
     "startFee": "int",
     "sharedFee": "int",
-    "requested": "int"
+    "requested": "int",
+    "ratePerSquareMetre": "int"
   },
   "weather_windows": {
     "id": "text",
@@ -40,7 +41,8 @@
     "area": "int",
     "at": "int",
     "received": "int",
-    "kind": "text"
+    "kind": "text",
+    "journey": "@journeys"
   },
   "dispatch_commitments": {
     "id": "text",
@@ -48,6 +50,34 @@
     "resource": "@resources",
     "from": "int",
     "to": "int",
-    "stage": "text"
+    "stage": "text",
+    "journey": "@journeys"
+  },
+  "field_bands": {
+    "id": "text",
+    "block": "@blocks",
+    "squareMetres": "int"
+  },
+  "travel_minutes": {
+    "id": "text",
+    "prior": "@blocks",
+    "next": "@blocks",
+    "minutes": "int"
+  },
+  "journeys": {
+    "id": "text",
+    "resource": "@resources",
+    "started": "int",
+    "ended": "int",
+    "commonCents": "int"
+  },
+  "settlement_lines": {
+    "id": "text",
+    "statement": "text",
+    "order": "@orders",
+    "journey": "@journeys",
+    "kind": "text",
+    "cents": "int",
+    "closedAt": "int"
   }
 }

@@ -25,8 +25,10 @@ test('样本字段、记录号及关联表可以独立读取', () => {
   }
 })
 
-test('不同来源的演练记录保有对应关系', () => {
-  assert.equal(row('field_notes', 'F2').order, row('field_notes', 'F4').order)
-  assert.notEqual(row('field_notes', 'F2').resource, row('field_notes', 'F4').resource)
-  assert.ok(row('field_notes', 'F2').received > row('field_notes', 'F3').received);
+test('关联样本保留来源范围和实际发生顺序', () => {
+  assert.equal(row('field_notes','F2').order,row('field_notes','F4').order)
+  assert.equal(row('field_notes','F2').band.split('-')[1],row('field_notes','F4').band.split('-')[0])
+  assert.equal(row('dispatch_commitments','C3').journey,row('dispatch_commitments','C4').journey)
+  assert.ok(row('field_notes','F2').received > row('field_notes','F3').received)
+  assert.equal(row('field_bands','P1-S10').squareMetres,110)
 })

@@ -64,7 +64,8 @@
       "required": 1600,
       "startFee": 8200,
       "sharedFee": 6000,
-      "requested": 491
+      "requested": 491,
+      "ratePerSquareMetre": 24
     },
     {
       "id": "A2",
@@ -73,7 +74,8 @@
       "required": 1200,
       "startFee": 7600,
       "sharedFee": 6000,
-      "requested": 510
+      "requested": 510,
+      "ratePerSquareMetre": 28
     },
     {
       "id": "A3",
@@ -82,7 +84,8 @@
       "required": 1300,
       "startFee": 7800,
       "sharedFee": 6500,
-      "requested": 725
+      "requested": 725,
+      "ratePerSquareMetre": 18
     }
   ],
   "weather_windows": [
@@ -132,7 +135,8 @@
       "area": 760,
       "at": 590,
       "received": 592,
-      "kind": "worked"
+      "kind": "worked",
+      "journey": "J1"
     },
     {
       "id": "F2",
@@ -141,8 +145,9 @@
       "band": "S07-S10",
       "area": 460,
       "at": 606,
-      "received": 633,
-      "kind": "worked"
+      "received": 820,
+      "kind": "worked",
+      "journey": "J1"
     },
     {
       "id": "F3",
@@ -152,7 +157,8 @@
       "area": 0,
       "at": 607,
       "received": 610,
-      "kind": "broken"
+      "kind": "broken",
+      "journey": "J1"
     },
     {
       "id": "F4",
@@ -162,7 +168,8 @@
       "area": 530,
       "at": 713,
       "received": 716,
-      "kind": "worked"
+      "kind": "worked",
+      "journey": "J2"
     },
     {
       "id": "F5",
@@ -172,7 +179,8 @@
       "area": 1200,
       "at": 752,
       "received": 758,
-      "kind": "worked"
+      "kind": "worked",
+      "journey": "J2"
     }
   ],
   "dispatch_commitments": [
@@ -182,7 +190,8 @@
       "resource": "D1",
       "from": 520,
       "to": 665,
-      "stage": "confirmed"
+      "stage": "confirmed",
+      "journey": "J1"
     },
     {
       "id": "C2",
@@ -190,7 +199,8 @@
       "resource": "D1",
       "from": 665,
       "to": 750,
-      "stage": "offered"
+      "stage": "offered",
+      "journey": null
     },
     {
       "id": "C3",
@@ -198,7 +208,8 @@
       "resource": "D4",
       "from": 690,
       "to": 731,
-      "stage": "acceptedHandover"
+      "stage": "acceptedHandover",
+      "journey": "J2"
     },
     {
       "id": "C4",
@@ -206,7 +217,232 @@
       "resource": "D4",
       "from": 742,
       "to": 781,
-      "stage": "confirmed"
+      "stage": "confirmed",
+      "journey": "J2"
+    }
+  ],
+  "field_bands": [
+    {
+      "id": "P1-S01",
+      "block": "P1",
+      "squareMetres": 125
+    },
+    {
+      "id": "P1-S02",
+      "block": "P1",
+      "squareMetres": 125
+    },
+    {
+      "id": "P1-S03",
+      "block": "P1",
+      "squareMetres": 130
+    },
+    {
+      "id": "P1-S04",
+      "block": "P1",
+      "squareMetres": 130
+    },
+    {
+      "id": "P1-S05",
+      "block": "P1",
+      "squareMetres": 130
+    },
+    {
+      "id": "P1-S06",
+      "block": "P1",
+      "squareMetres": 120
+    },
+    {
+      "id": "P1-S07",
+      "block": "P1",
+      "squareMetres": 110
+    },
+    {
+      "id": "P1-S08",
+      "block": "P1",
+      "squareMetres": 120
+    },
+    {
+      "id": "P1-S09",
+      "block": "P1",
+      "squareMetres": 120
+    },
+    {
+      "id": "P1-S10",
+      "block": "P1",
+      "squareMetres": 110
+    },
+    {
+      "id": "P1-S11",
+      "block": "P1",
+      "squareMetres": 100
+    },
+    {
+      "id": "P1-S12",
+      "block": "P1",
+      "squareMetres": 105
+    },
+    {
+      "id": "P1-S13",
+      "block": "P1",
+      "squareMetres": 105
+    },
+    {
+      "id": "P1-S14",
+      "block": "P1",
+      "squareMetres": 110
+    },
+    {
+      "id": "P1-S15",
+      "block": "P1",
+      "squareMetres": 90
+    },
+    {
+      "id": "P2-S01",
+      "block": "P2",
+      "squareMetres": 175
+    },
+    {
+      "id": "P2-S02",
+      "block": "P2",
+      "squareMetres": 175
+    },
+    {
+      "id": "P2-S03",
+      "block": "P2",
+      "squareMetres": 170
+    },
+    {
+      "id": "P2-S04",
+      "block": "P2",
+      "squareMetres": 170
+    },
+    {
+      "id": "P2-S05",
+      "block": "P2",
+      "squareMetres": 170
+    },
+    {
+      "id": "P2-S06",
+      "block": "P2",
+      "squareMetres": 170
+    },
+    {
+      "id": "P2-S07",
+      "block": "P2",
+      "squareMetres": 170
+    },
+    {
+      "id": "P2-S08",
+      "block": "P2",
+      "squareMetres": 150
+    },
+    {
+      "id": "P3-S01",
+      "block": "P3",
+      "squareMetres": 650
+    },
+    {
+      "id": "P3-S02",
+      "block": "P3",
+      "squareMetres": 650
+    },
+    {
+      "id": "P3-S03",
+      "block": "P3",
+      "squareMetres": 700
+    }
+  ],
+  "travel_minutes": [
+    {
+      "id": "TR1",
+      "prior": "P1",
+      "next": "P2",
+      "minutes": 11
+    },
+    {
+      "id": "TR2",
+      "prior": "P2",
+      "next": "P1",
+      "minutes": 11
+    },
+    {
+      "id": "TR3",
+      "prior": "P1",
+      "next": "P3",
+      "minutes": 37
+    },
+    {
+      "id": "TR4",
+      "prior": "P3",
+      "next": "P1",
+      "minutes": 37
+    },
+    {
+      "id": "TR5",
+      "prior": "P2",
+      "next": "P3",
+      "minutes": 42
+    },
+    {
+      "id": "TR6",
+      "prior": "P3",
+      "next": "P2",
+      "minutes": 42
+    }
+  ],
+  "journeys": [
+    {
+      "id": "J1",
+      "resource": "D1",
+      "started": 520,
+      "ended": 607,
+      "commonCents": 3500
+    },
+    {
+      "id": "J2",
+      "resource": "D4",
+      "started": 690,
+      "ended": 768,
+      "commonCents": 6000
+    }
+  ],
+  "settlement_lines": [
+    {
+      "id": "SL1",
+      "statement": "ST-54",
+      "order": "A1",
+      "journey": "J2",
+      "kind": "travel",
+      "cents": 1838,
+      "closedAt": 790
+    },
+    {
+      "id": "SL2",
+      "statement": "ST-54",
+      "order": "A2",
+      "journey": "J2",
+      "kind": "travel",
+      "cents": 4162,
+      "closedAt": 790
+    },
+    {
+      "id": "SL3",
+      "statement": "ST-54",
+      "order": "A1",
+      "journey": "J2",
+      "kind": "worked",
+      "cents": 12720,
+      "closedAt": 790
+    },
+    {
+      "id": "SL4",
+      "statement": "ST-54",
+      "order": "A1",
+      "journey": "J2",
+      "kind": "start",
+      "cents": 8200,
+      "closedAt": 790
     }
   ]
 }
